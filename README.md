@@ -1,3 +1,5 @@
+<img width="269" height="139" alt="image" src="https://github.com/user-attachments/assets/40189b54-d2bf-46ae-8384-2b5fd04e7417" />BalaBhavan Govt SChool
+
 # AI School Portal Platform
 
 Production-style AI-powered institutional platform focused on backend engineering, retrieval systems, semantic search, and scalable digital infrastructure for educational and cultural institutions.
